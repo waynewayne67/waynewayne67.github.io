@@ -1,0 +1,4 @@
+const lightbox=document.querySelector('.lightbox');let previousFocus;
+document.querySelectorAll('.image-zoom').forEach(button=>button.addEventListener('click',()=>{previousFocus=button;const image=button.querySelector('img');lightbox.querySelector('img').src=image.src;lightbox.querySelector('img').alt=image.alt;lightbox.querySelector('p').textContent=button.closest('figure').querySelector('figcaption').textContent;lightbox.showModal();document.body.style.overflow='hidden';}));
+lightbox.querySelector('button').addEventListener('click',()=>lightbox.close());lightbox.addEventListener('click',event=>{if(event.target===lightbox)lightbox.close()});lightbox.addEventListener('close',()=>{document.body.style.overflow='';previousFocus?.focus()});
+document.querySelectorAll('video').forEach(video=>video.addEventListener('play',()=>document.querySelectorAll('video').forEach(other=>{if(other!==video)other.pause()})));

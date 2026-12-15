@@ -1,0 +1,593 @@
+[
+  {
+    "id": "pontoon",
+    "name": "GPS-guided pontoon steering",
+    "short": "",
+    "category": "Robotics",
+    "tag": "VOLTIC SHIPPING \u00b7 ENGINEERING INTERNSHIP",
+    "image": "pontoon.webp",
+    "status": "Prototype built \u00b7 land-tested",
+    "summary": "Dual-rudder steering prototype with GPS guidance, LoRa telemetry, and encoder feedback. Built and land-tested during my Voltic Shipping internship.",
+    "stats": [
+      [
+        "\u00b11\u00b0",
+        "Rudder positioning"
+      ],
+      [
+        "18/18",
+        "Coordinate scenarios"
+      ],
+      [
+        "10 weeks",
+        "Prototype delivery"
+      ]
+    ],
+    "intro": "A GPS-guided steering prototype for a towed pontoon, developed and delivered in 10 weeks.",
+    "role": "I independently designed and fabricated the steering hardware, developed C++ firmware across three microcontrollers, integrated the electronics, and performed the land-based validation at Voltic Shipping.",
+    "sections": [
+      [
+        "Design and fabrication",
+        "Designed and manufactured five custom components, integrated two linear actuators and rudder linkages, and developed C++ firmware across three microcontrollers. The system includes GPS guidance, LoRa communication, encoder feedback, and SD logging."
+      ],
+      [
+        "Testing",
+        "Passed 18 coordinate-based guidance scenarios and completed four land tests. Demonstrated \u00b11\u00b0 rudder positioning over a \u00b120\u00b0 range and 100 m LoRa communication. Structural calculations and simulation used a factor-of-safety basis of 2."
+      ],
+      [
+        "Status",
+        "The cart setup is a temporary system demonstration. The assembly was not installed on the pontoon; the CAD shows the intended integration. On-water performance has not been tested."
+      ]
+    ],
+    "gallery": [
+      [
+        "pontoon-build.webp",
+        "Fabricated steering hardware, actuators, and electronics."
+      ],
+      [
+        "pontoon-cart.webp",
+        "Temporary cart-mounted system showcase; not a pontoon installation."
+      ],
+      [
+        "pontoon-detail.webp",
+        "Rudder linkage and actuator integration."
+      ]
+    ],
+    "video": [
+      "pontoon.mp4",
+      "Homing sequence",
+      "Actuator initialization on the physical prototype."
+    ],
+    "specs": [
+      [
+        "Prototype mass",
+        "20 kg"
+      ],
+      [
+        "Actuator force",
+        "Up to 3,500 N per actuator"
+      ],
+      [
+        "Steering range",
+        "\u00b120\u00b0"
+      ],
+      [
+        "Positioning accuracy",
+        "\u00b11\u00b0 reported"
+      ],
+      [
+        "Wireless range",
+        "100 m demonstrated"
+      ],
+      [
+        "Custom components",
+        "5"
+      ],
+      [
+        "Guidance",
+        "GPS line-of-sight"
+      ],
+      [
+        "Embedded system",
+        "3 microcontrollers \u00b7 C++ \u00b7 LoRa \u00b7 SD logging"
+      ],
+      [
+        "Internship",
+        "May\u2013September 2026"
+      ]
+    ]
+  },
+  {
+    "id": "lunabotics",
+    "name": "Lunabotics excavation system",
+    "short": "",
+    "category": "Robotics",
+    "tag": "UMASS AMHERST \u00b7 NASA LUNABOTICS",
+    "image": "excavator.webp",
+    "status": "Mechanism tested \u00b7 throughput unmeasured",
+    "summary": "Designed the excavation chain and linear-actuation system. Initial mechanism testing complete; targeting 10\u201320 kg/min.",
+    "stats": [
+      [
+        "10\u201320 kg/min",
+        "Target excavation rate"
+      ],
+      [
+        "6 / 12",
+        "Installed / maximum buckets"
+      ],
+      [
+        "3",
+        "Design iterations"
+      ]
+    ],
+    "intro": "A chain-driven bucket excavator with linear actuation for a UMass Amherst Lunabotics robot.",
+    "role": "I designed the complete excavation chain and linear-actuating system and lead the three-person excavation team. My work includes CAD, mechanical integration, design iteration, and bucket fabrication.",
+    "sections": [
+      [
+        "Design and fabrication",
+        "Designed the complete excavation chain and linear-actuating system, including the chassis interfaces. Three iterations reduced mass by 0.5 kg and simplified assembly. Fabricated bucket hardware and led the three-person excavation team."
+      ],
+      [
+        "Testing and targets",
+        "Initial mechanism testing is complete. The current assembly has six buckets, with capacity for twelve. Target excavation rate is 10\u201320 kg/min; measured throughput is pending. The 42 mm digging depth is an operating assumption."
+      ]
+    ],
+    "gallery": [
+      [
+        "lunabotics.webp",
+        "Full robot CAD showing excavation and chassis integration."
+      ]
+    ],
+    "video": [
+      "lunabotics.mp4",
+      "Excavation mechanism test",
+      "Physical mechanism testing; this clip does not establish a measured digging rate."
+    ],
+    "specs": [
+      [
+        "Subsystem mass basis",
+        "Approximately 10 kg"
+      ],
+      [
+        "Buckets installed / maximum",
+        "6 / 12"
+      ],
+      [
+        "CAD volume per bucket",
+        "486 cm\u00b3"
+      ],
+      [
+        "Chain-loop length",
+        "1,347.04 mm"
+      ],
+      [
+        "Chain speed at 40 / 80 RPM",
+        "0.226 / 0.452 m/s"
+      ],
+      [
+        "Assumed operating dig depth",
+        "42 mm"
+      ],
+      [
+        "Target excavation rate",
+        "10\u201320 kg/min"
+      ],
+      [
+        "Measured excavation rate",
+        "Pending"
+      ],
+      [
+        "Drive torque design basis",
+        "At least 5 Nm"
+      ],
+      [
+        "Drive ratio",
+        "1:1"
+      ]
+    ]
+  },
+  {
+    "id": "daros",
+    "name": "DaROS compound planetary gearbox",
+    "short": "",
+    "category": "Mechanisms",
+    "tag": "DAROS LAB \u00b7 ROBOTIC ACTUATION",
+    "image": "gearbox.webp",
+    "status": "CAD complete \u00b7 manufacturing study",
+    "summary": "9:1 compound planetary gearbox for robotic actuation. Complete CAD and preliminary analysis; manufacturing options under review.",
+    "stats": [
+      [
+        "9:1",
+        "Reduction ratio"
+      ],
+      [
+        "74.79 Nm",
+        "Ideal peak output torque"
+      ],
+      [
+        "100 mm",
+        "Maximum actuator diameter"
+      ]
+    ],
+    "intro": "A three-planet transmission with sun input, carrier output, and a fixed ring, designed within a 100 mm actuator envelope.",
+    "role": "I developed the complete gearbox independently: gear geometry, carrier, rotor adapter, bearing supports, packaging, CAD, and preliminary engineering analysis.",
+    "sections": [
+      [
+        "Design",
+        "Designed all gears, the carrier, rotor adapter, bearing supports, and assembly in Onshape. The design includes an 86 mm ring OD, a 9 mm through-bore, and stationary planet pins with bushings."
+      ],
+      [
+        "Analysis",
+        "Calculated gear forces and preliminary bending/contact stresses for the current 25\u00b0 design. Targets are a 1.5 bending fatigue safety factor, 1,000-hour life, and \u226410 arcmin output backlash. Physical performance and efficiency remain unverified."
+      ],
+      [
+        "Current work",
+        "Evaluating manufacturing methods and a change to 20\u00b0 pressure angles. The specifications below describe the existing 25\u00b0 configuration; a revised design will require updated calculations."
+      ]
+    ],
+    "gallery": [],
+    "video": [
+      "gearbox.mp4",
+      "Gearbox motion study",
+      "Shortened CAD animation of the current assembly."
+    ],
+    "specs": [
+      [
+        "Input / output / fixed",
+        "Sun / carrier / ring"
+      ],
+      [
+        "Compound planets",
+        "3"
+      ],
+      [
+        "Reduction",
+        "9:1"
+      ],
+      [
+        "Peak input torque",
+        "8.31 Nm"
+      ],
+      [
+        "Theoretical peak output",
+        "74.79 Nm, before losses"
+      ],
+      [
+        "Shock-factored output design load",
+        "112.19 Nm"
+      ],
+      [
+        "Input / output speed",
+        "1,606 / 178.44 RPM"
+      ],
+      [
+        "Ring OD / actuator envelope",
+        "86 / 100 mm"
+      ],
+      [
+        "Through-bore / planet bores",
+        "9 / 8 mm"
+      ],
+      [
+        "Center distance",
+        "27 mm"
+      ],
+      [
+        "Pressure angle",
+        "25\u00b0 current; 20\u00b0 under consideration"
+      ],
+      [
+        "Face width",
+        "5 mm"
+      ],
+      [
+        "Profile shifts, sun / large / small / ring",
+        "0 / 0 / +0.3 / +0.3"
+      ],
+      [
+        "Target life / backlash",
+        "1,000 h / \u226410 arcmin"
+      ],
+      [
+        "Target bending fatigue safety factor",
+        "1.5"
+      ],
+      [
+        "Transmission efficiency",
+        "Not yet established"
+      ]
+    ]
+  },
+  {
+    "id": "retars",
+    "name": "ReTARS walking robot",
+    "short": "",
+    "category": "Robotics",
+    "tag": "PERSONAL PROJECT \u00b7 ROBOTIC MECHANISMS",
+    "image": "retars.webp",
+    "status": "Leg mechanism tested",
+    "summary": "Designed and fabricated a rack-and-pinion leg mechanism. Tested approximately 80 mm travel with a 150 g load.",
+    "stats": [
+      [
+        "~80 mm",
+        "Validated leg travel"
+      ],
+      [
+        "150 g",
+        "Tested leg load"
+      ],
+      [
+        "600 g",
+        "Mechanism mass"
+      ]
+    ],
+    "intro": "A personal robot project using custom gears, actuator housings, and guided rack-and-pinion legs.",
+    "role": "I designed and fabricated the mechanism, custom gears, and actuator housings, iterating through three versions and testing the linear-actuator legs.",
+    "sections": [
+      [
+        "Design",
+        "Designed and fabricated the mechanism through three iterations. The full CAD assembly includes the linear legs and a central geared rotation system."
+      ],
+      [
+        "Testing",
+        "The linear-actuator legs operated as intended, with approximately 80 mm travel and a 150 g load capacity. Full-body movement and walking have not been tested."
+      ]
+    ],
+    "gallery": [
+      [
+        "retars-leg.webp",
+        "Individual rack-and-pinion leg with guide rods and motor."
+      ]
+    ],
+    "video": [
+      "retars.mp4",
+      "Linear-actuator leg test",
+      "Tested leg subsystem; full robot locomotion remains unverified."
+    ],
+    "specs": [
+      [
+        "Mechanism mass",
+        "600 g"
+      ],
+      [
+        "Designed degrees of freedom",
+        "2"
+      ],
+      [
+        "Tested linear travel",
+        "Approximately 80 mm"
+      ],
+      [
+        "Tested leg load",
+        "150 g"
+      ],
+      [
+        "Design iterations",
+        "3"
+      ],
+      [
+        "Filament cost",
+        "Approximately $15"
+      ],
+      [
+        "Full-body walking validation",
+        "Pending"
+      ]
+    ]
+  },
+  {
+    "id": "pot-handle",
+    "name": "Multifunctional pot handle",
+    "short": "",
+    "category": "Manufacturing",
+    "tag": "MIE 313 \u00b7 MECHANICAL DESIGN & MACHINING",
+    "image": "pot-final.webp",
+    "status": "Machined \u00b7 four FEA load cases",
+    "summary": "Manually machined 6061-T6 aluminum handle with carabiner and bottle-opener features. Three iterations and four final-design FEA load cases.",
+    "stats": [
+      [
+        "6061-T6",
+        "Aluminum"
+      ],
+      [
+        "4",
+        "FEA load cases"
+      ],
+      [
+        "3",
+        "Design iterations"
+      ]
+    ],
+    "intro": "A removable camping-pot handle with integrated carabiner and bottle-opener features.",
+    "role": "I developed the design through three iterations, performed final-design FEA for four load cases, completed the drawing and GD&T work, and manufactured the entire body from stock preparation through cutting all features.",
+    "sections": [
+      [
+        "Design and manufacturing",
+        "Iterated from a truss-like frame to a curved bottle opener, then a straight-sided opener for easier manual machining. Prepared the stock and machined the entire body, including pockets, profile, mounting holes, and functional features."
+      ],
+      [
+        "Analysis",
+        "Completed FEA for primary bending, secondary bending, major-axis tension, and triaxial tension. The report uses 46.68 N nominal pot load, 88.46 N doubled-payload load, and 88.96 N carabiner load."
+      ],
+      [
+        "Results",
+        "The report\u2019s combined bending/torsion hand calculation gives FOS 2.18 for nominal pot loading and 1.15 for doubled payload, against a target of 2. These are calculated results; physical load testing is not documented."
+      ]
+    ],
+    "gallery": [
+      [
+        "pot-concept.webp",
+        "First iteration: truss-like frame and wire-gate concept."
+      ],
+      [
+        "pot-curved.webp",
+        "Second iteration: rectangular pockets and curved bottle opener."
+      ],
+      [
+        "pot-final.webp",
+        "Final iteration: straight-sided opener for manual machining."
+      ],
+      [
+        "pot-fea.webp",
+        "Final-design FEA summary supplied for four loading cases."
+      ],
+      [
+        "pot-drawing.webp",
+        "Supplied dimensioned drawing excerpt."
+      ]
+    ],
+    "specs": [
+      [
+        "Material",
+        "6061-T6 aluminum"
+      ],
+      [
+        "Stock / final envelope",
+        "203.2 \u00d7 50.8 \u00d7 6.35 mm"
+      ],
+      [
+        "Nominal pot service load",
+        "46.68 N"
+      ],
+      [
+        "Doubled-water overload case",
+        "88.46 N"
+      ],
+      [
+        "Carabiner design load",
+        "20 lbf / 88.96 N"
+      ],
+      [
+        "Yield safety-factor target",
+        "2"
+      ],
+      [
+        "Nominal combined-load analytical FOS",
+        "2.18"
+      ],
+      [
+        "Doubled-payload analytical FOS",
+        "1.15"
+      ],
+      [
+        "Mounting interface",
+        "Two 1/4-20 threaded holes"
+      ],
+      [
+        "Mass target",
+        "42.5 g, tentative; not measured mass"
+      ]
+    ],
+    "downloads": [
+      [
+        "pot-report.pdf",
+        "Design & analysis report"
+      ],
+      [
+        "pot-drawing-completed.pdf",
+        "Drawing with completed title block"
+      ]
+    ]
+  },
+  {
+    "id": "sheet-metal",
+    "name": "PCB display plate & clips",
+    "short": "",
+    "category": "Manufacturing",
+    "tag": "SHEET METAL \u00b7 TOLERANCING & FABRICATION",
+    "image": "display-plate-cad.webp",
+    "status": "Fabricated \u00b7 assembled",
+    "summary": "PCB display plate and retaining clips. Designed the plate, revised mounting holes for tolerance, applied GD&T, and completed bending and sandblasting.",
+    "stats": [
+      [
+        "GD&T",
+        "Drawing & tolerancing"
+      ],
+      [
+        "Waterjet",
+        "Blank cutting process"
+      ],
+      [
+        "Press brake",
+        "Plate forming"
+      ]
+    ],
+    "intro": "Waterjet-cut and press-brake-formed parts that support a PCB display and secure it to the assembly.",
+    "role": "My primary responsibility was the display plate: design, GD&T, mounting-hole revisions for tolerance accommodation, press-brake bending, and sandblasting.",
+    "sections": [
+      [
+        "Design",
+        "My primary contribution was the display plate. Applied GD&T and redesigned mounting holes to accommodate tolerance variation at the PCB interface."
+      ],
+      [
+        "Fabrication",
+        "The plate and clips were waterjet-cut and press-brake-formed. I bent and sandblasted the display plate. The drawings and fabrication photos are included below."
+      ]
+    ],
+    "gallery": [
+      [
+        "display-plate-cad.webp",
+        "Display plate CAD."
+      ],
+      [
+        "clip-cad.webp",
+        "Retaining clip CAD."
+      ],
+      [
+        "sheet-assembly.webp",
+        "Assembled display plate and retaining clips."
+      ],
+      [
+        "sheet-flat.webp",
+        "Waterjet-cut display-plate blank before bending."
+      ],
+      [
+        "sheet-bent.webp",
+        "Display plate after press-brake forming."
+      ],
+      [
+        "sheet-clips-flat.webp",
+        "Waterjet-cut clip blanks."
+      ],
+      [
+        "sheet-clip.webp",
+        "Formed retaining clip."
+      ]
+    ],
+    "specs": [
+      [
+        "Function",
+        "PCB display support and retention"
+      ],
+      [
+        "Primary contribution",
+        "Display-plate design and fabrication"
+      ],
+      [
+        "Cutting process",
+        "Waterjet"
+      ],
+      [
+        "Forming process",
+        "Press brake"
+      ],
+      [
+        "Plate finishing",
+        "Sandblasting"
+      ],
+      [
+        "Design focus",
+        "GD&T and mounting-hole tolerance accommodation"
+      ]
+    ],
+    "downloads": [
+      [
+        "display-drawing.pdf",
+        "Display plate drawing"
+      ],
+      [
+        "clip-drawing.pdf",
+        "Clip drawing"
+      ]
+    ]
+  }
+]
